@@ -87,7 +87,7 @@ The complete QA case study is provided as a PDF document and includes:
 - Automated API testing and response validation
 - Final analysis and conclusions
 
-👉 **[Download QA Case Study (PDF)]((./QA_Case_Study.pdf )**
+👉 **[Download QA Case Study (PDF)](QA_Case_Study.pdf )**
 
 ---
 
